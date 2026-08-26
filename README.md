@@ -204,7 +204,7 @@ class Config:
 
 ## 📞 Support
 
-- **Email**: gsmhteam276@gmail.com
+- **Email**:gsmhteam276@gmail.com
 Whatsapp +2339033996556
 - **Issues**: Create an issue on GitHub
 - **Community**: Discord server (link TBA)
